@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <script src="https://code.jquery.com/jquery-3.6.1.js"></script>
+    <script src="JS/funcoes.js"></script>
+    <script src="JS/esconder.js"></script>
+    <title>LH Games - Login</title>
+</head>
+<body>
+    <header>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="img/logo.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Promoções</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Consoles</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Jogos</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Procurar" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    </header>
+    <main>
+        <section id="section-login">
+            <h1>Login</h1>
+            <div class="d-flex justify-content-center">
+                <form method="post" action="" id="login">
+                    <p>
+                        <label for="usuario">Nome</label>
+                        <input id="usuario" name="usuario" required="required" type="text" placeholder="Insira o seu usuário" class="form-control">
+                    </p>
+                    <p>
+                        <label for="usuario">Senha</label>
+                        <input id="senha" name="senha" required="required" type="password" placeholder="Insira o sua senha" class="form-control">
+                    </p>
+                    <p>
+                        <input type="button" value="login" class="btn btn-primary" id="bt-login" onclick="login()">
+                    </p>
+                </form>
+            </div>
+        </section>
+        <section id="section-cadastre">
+            <div id="botao-cadastrar">
+                <button type="button" class="btn btn-info">Cadastre-se</button>
+            </div>
+            <div id="form-cadastrar">
+                <h1>Criar conta</h1>
+                <p>Informe seus dados abaixo para criar sua conta.</p>
+
+                <div class="d-flex justify-content-center">
+                    <form method="post" action="" id="login">
+                        <p>
+                            <label for="usuario">Usuário: </label>
+                            <input id="usuario" name="usuario" required="required" type="text" placeholder="Nome de usuário" class="form-control">
+                        </p>
+                        <p>
+                            <label for="email">E-mail: </label>
+                            <input id="email" name="email" required="required" type="email" placeholder="seuemail@email.com.br" class="form-control">
+                        </p>
+                        <p>
+                        <label for="usuario">Senha: </label>
+                        <input id="senha" name="senha" required="required" type="password" placeholder="Mínimo de 6 caracteres" class="form-control">
+                    </p>
+                    <p>
+                      <input type="button" value="cadastrar" class="btn btn-primary" id="bt-cadastrar" onclick="cadastrar()">
+                    </p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Desenvolvido por Alex &copy;</p>
+    </footer>
+</body>
+</html>
